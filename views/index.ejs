@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="styles/layout.css">
+  <link rel="stylesheet" href="styles/content.css">
+  <link rel="stylesheet" href="styles/styles.css">
+  <title>Blog Content</title>
+</head>
+<body>
+  <main> 
+    <%- include('partials/header') %>
+
+    <h1 class="title">Enter your content</h1> 
+    <div class="form-container"> 
+      <form 
+        action="/home" 
+        method="post" 
+      > 
+        <label for="bTitle"><h4>Blog Name</h4></label> 
+        <input 
+          type="text" 
+          id="bTitle" 
+          name="blogTitle" 
+          placeholder="Enter your blog name..." 
+          required 
+        /> 
+
+        <label for="bDes"><h4>Blog Description</h4></label> 
+        <textarea 
+          type="text" 
+          id="bDes" 
+          name="blogDes" 
+          placeholder="Enter your blog post here...." 
+          rows="6" 
+          required 
+        > 
+        </textarea> 
+        <input 
+          type="submit" 
+          value="PUBLISH" 
+        /> 
+      </form> 
+    </div> 
+  </main>
+  <%- include('partials/footer') %>
+</body>
+</html>
+

@@ -1,0 +1,105 @@
+/* Global Styles */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+  }
+  
+  /* Navbar Styles */
+  .navbar-mainbg {
+    background-color: #1c8a9d; /* สีพื้นหลังของ navbar */
+  }
+  
+  .navbar-logo {
+    color: #ffffff;
+    font-size: 1.5rem;
+    font-weight: bold;
+    text-transform: uppercase;
+  }
+  
+  .navbar-toggler {
+    border: none;
+    background: none;
+    outline: none;
+  }
+  
+  .navbar-toggler i {
+    color: #ffffff;
+  }
+  
+  .navbar-nav {
+    display: flex;
+    flex-direction: row;
+  }
+  
+  .nav-item {
+    margin-left: 20px;
+  }
+  
+  .nav-link {
+    color: #ffffff;
+    font-size: 1rem;
+    text-transform: uppercase;
+    padding: 10px 15px;
+    display: flex;
+    align-items: center;
+    transition: color 0.3s;
+  }
+  
+  .nav-link:hover {
+    color: #f1c40f; /* เปลี่ยนสีเมื่อ hover */
+  }
+  
+  .nav-link i {
+    margin-right: 8px; /* ระยะห่างระหว่างไอคอนกับข้อความ */
+  }
+  
+  .hori-selector {
+    position: absolute;
+    height: 3px;
+    background-color: #f1c40f; /* สีของแถบเลือก */
+    bottom: 0;
+    left: 0;
+    width: 0;
+    transition: width 0.3s;
+  }
+  
+  .nav-item.active .hori-selector {
+    width: 100%;
+  }
+  
+  @media (max-width: 768px) {
+    .navbar-nav {
+      flex-direction: column;
+      margin-top: 10px;
+    }
+  
+    .nav-item {
+      margin-left: 0;
+      margin-bottom: 10px;
+    }
+  }
+  
+  /* Global Styles */
+  html, body {
+    height: 100%; /* ให้แน่ใจว่า html และ body ใช้ความสูงเต็มหน้าจอ */
+    margin: 0; /* ลบ margin ของ body */
+  }
+  
+  /* Flex Container for Full-Height Layout */
+  body {
+    display: flex;
+    flex-direction: column;
+  }
+  
+  /* Main Content Area */
+  main {
+    flex: 1; /* ให้เนื้อหาหลักขยายเต็มพื้นที่ที่เหลือ */
+  }
+  
+  /* Footer Styles */
+  footer {
+    background-color: #1c8a9d; /* สีพื้นหลังของ footer */
+    color: #ffffff;
+    padding: 20px;
+    text-align: center;
+  }

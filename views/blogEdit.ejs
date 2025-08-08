@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Edit Blog</title>
+  <link rel="stylesheet" href="/styles/styles.css">
+  <link rel="stylesheet" href="/styles/content.css">
+</head>
+<body>
+  <%- include('partials/header') %>
+  <main>
+    <h1>Edit Blog</h1>
+    <div class="form-container">
+      <form action="/edit/<%= blogDetails.id %>" method="post">
+        <label for="bTitle">Blog Title</label>
+        <input type="text" id="bTitle" name="blogTitle" value="<%= blogDetails.title %>" required />
+
+        <label for="bDes">Blog Description</label>
+        <textarea id="bDes" name="blogDes" rows="6" required><%= blogDetails.description %></textarea>
+
+        <input type="submit" value="Update Blog" />
+      </form>
+    </div>
+  </main>
+</body>
+</html>
